@@ -14,6 +14,7 @@ Within the Transactions page you see the current amount money needing the pay of
 ![Upcoming Bills](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/Transactions.png)
 
 You can check the summary of your spending through the Monthly Spending and Overview pages. 
+![Overview](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/Overview.png)
 
 Lastly, you can edit the remaining details of your profile under the login navigation bar and delete your account whenever.
 ![Profile](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/Profile.png)
