@@ -22,6 +22,8 @@ Lastly, you can edit the remaining details of your profile under the login navig
 With all that in mind, you should have all the tools to create a lock in a sound budget for your future!
 
 ## Security Notes, Caveats, and Disclaimers
+* Software security only extends locally. We are not responsible for data leaks as this is a closed system. 
+* Two Factor Authorization isn't implemented to final release due to complications of environmental variables added to Github causing problems with the Twilio servers.
 
 ## Release License
 
