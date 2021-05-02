@@ -6,7 +6,14 @@ After signing up you will be redirected to the overview page where you can begin
 
 Once a sound budget and set, you can now add current and future expenses through the Upcoming Bills Page. Here you can set who to pay, how much, the pay frequency, and even the period of time needed to pay off the bill. This also doubles as the current income 
 
-Within the Transactions page you see the current amount money needing the pay off, and here you can set transactions made to pay off the current deficit. 
+Within the Transactions page you see the current amount money needing the pay off through scheduled and cleared transactions. Here you can edit and delete bills that were made and check your current total balance. It will help make the decision whether to pay off something now or later.
+
+You can check the summary of your spending through the Monthly Spending and Overview pages. 
+
+Lastly, you can edit the remaining details of your profile under the login navigation bar and delete your account whenever.
+
+With all that in mind, you should have all the tools to create a lock in a sound budget for your future!
+
 ## Security Notes, Caveats, and Disclaimers
 
 ## Release License
