@@ -1,5 +1,4 @@
-# Secure The Bag
-## Team Members
+## Secure The Bag (Team Members)
 * [Nadine Alcantara]()
 * [Jennifer Hsu]()
 * [Andre Joseph Ruiz]()
