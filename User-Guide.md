@@ -5,7 +5,7 @@ Signing up includes your name and a valid phone number and email, which will be 
 
 After signing up you will be redirected to the overview page where you can begin setting up your budget plans. For each month, you can set a set amount of money with categories on use. 
 
-![Budget](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/Add-Budget.png)
+<img class="ui center medium image" src="../images/Add-Budget.png">
 
 Once a sound budget and set, you can now add current and future expenses through the Upcoming Bills Page. Here you can set who to pay, how much, the pay frequency, and even the period of time needed to pay off the bill. 
 ![Upcoming Bills](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/Upcoming-Bills.png)
