@@ -4,7 +4,3 @@ Budget Lock is a budget tracker web application which allows users to track one'
 
 ## Home Page
 ![Budget Lock's Homepage](https://github.com/secure-the-bag/budget-lock/blob/master/app/public/images/home.png)
-
-## Contact Information
-* Andre Ruiz:
-* Nadine Alcantara 
