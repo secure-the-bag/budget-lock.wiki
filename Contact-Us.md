@@ -2,4 +2,4 @@
 * [Nadine Alcantara](https://github.com/nadine-alcantara)
 * [Jennifer Hsu](https://github.com/jhsuP)
 * [Andre Joseph Ruiz](https://github.com/ruizaj)
-* [Daphne Marie Tapia](https://github.com/dmtapia)
+* [Daphne Marie Tapia](https://dmtapia.github.io)
